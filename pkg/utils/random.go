@@ -27,7 +27,7 @@ func RandInt(min, max int) int {
 	mu.Lock()
 	defer mu.Unlock()
 	ensureInit()
-	return min + rng.Intn(max-min)
+	return min + rng.Intn(max-min+1)
 }
 
 func RandFloat() float64 {
